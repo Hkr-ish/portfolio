@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Rishabh Yadav | Portfolio</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@300;400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#ec5b13",
+                        "background-light": "#f8f6f6",
+                        "background-dark": "#221610",
+                    },
+                    fontFamily: {
+                        "display": ["Public Sans", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        .glass-card {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+        }
+        .dark .glass-card {
+            background: rgba(34, 22, 16, 0.7);
+            border: 1px solid rgba(236, 91, 19, 0.1);
+        }
+        .gradient-bg {
+            background: linear-gradient(135deg, #fce7f3 0%, #e0e7ff 50%, #fef3c7 100%);
+        }
+        .dark .gradient-bg {
+            background: linear-gradient(135deg, #221610 0%, #3a1c0b 100%);
+        }
+    </style>
+</head>
+<body class="font-display bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 transition-colors duration-300">
+<div class="relative min-h-screen w-full overflow-x-hidden gradient-bg">
+<!-- Navigation -->
+<nav class="sticky top-0 z-50 px-6 py-4 flex justify-center">
+<div class="layout-content-container flex w-full max-w-[1200px] items-center justify-between glass-card rounded-2xl px-6 py-3">
+<div class="flex items-center gap-3">
+<div class="bg-primary p-1.5 rounded-lg">
+<span class="material-symbols-outlined text-white">developer_mode</span>
+</div>
+<h2 class="text-xl font-bold tracking-tight text-slate-900 dark:text-white">RY <span class="text-primary">Portfolio</span></h2>
+</div>
+<div class="hidden md:flex items-center gap-8 font-medium">
+<a class="hover:text-primary transition-colors" href="#work">Work</a>
+<a class="hover:text-primary transition-colors" href="#skills">Skills</a>
+<a class="hover:text-primary transition-colors" href="#experience">Experience</a>
+<a class="hover:text-primary transition-colors" href="#about">About</a>
+</div>
+<div class="flex items-center gap-4">
+<button class="flex items-center justify-center rounded-full w-10 h-10 bg-primary/10 dark:bg-primary/20 text-primary hover:bg-primary hover:text-white transition-all" onclick="document.documentElement.classList.toggle('dark')">
+<span class="material-symbols-outlined dark:hidden">dark_mode</span>
+<span class="material-symbols-outlined hidden dark:block text-primary">light_mode</span>
+</button>
+<button class="bg-primary text-white px-5 py-2 rounded-xl font-bold text-sm shadow-lg shadow-primary/20 hover:scale-105 transition-transform">
+                        Let's Talk
+                    </button>
+</div>
+</div>
+</nav>
+<main class="max-w-[1200px] mx-auto px-6 pb-20">
+<!-- Hero Section -->
+<section class="flex flex-col @[864px]:flex-row gap-12 py-16 md:py-24 items-center">
+<div class="flex-1 space-y-8">
+<div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-primary/10 border border-primary/20 text-primary text-xs font-bold uppercase tracking-wider">
+<span class="relative flex h-2 w-2">
+<span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-primary opacity-75"></span>
+<span class="relative inline-flex rounded-full h-2 w-2 bg-primary"></span>
+</span>
+                        Available for Work
+                    </div>
+<h1 class="text-5xl md:text-7xl font-black leading-tight tracking-tight text-slate-900 dark:text-white">
+                        Rishabh <span class="text-primary">Yadav</span>
+</h1>
+<p class="text-lg md:text-xl text-slate-600 dark:text-slate-300 max-w-xl leading-relaxed">
+                        Software Developer | AI/ML Enthusiast | Data Analytics. Based in <span class="font-bold text-slate-900 dark:text-white">Delhi, India.</span> Crafting digital experiences with precision and intelligence.
+                    </p>
+<div class="flex flex-wrap gap-4 pt-4">
+<button class="px-8 py-4 bg-primary text-white rounded-xl font-bold shadow-xl shadow-primary/30 hover:translate-y-[-2px] transition-all">
+                            View My Projects
+                        </button>
+<button class="px-8 py-4 glass-card text-slate-900 dark:text-white rounded-xl font-bold hover:bg-white/50 dark:hover:bg-primary/10 transition-all border border-slate-200 dark:border-primary/20">
+                            Download CV
+                        </button>
+</div>
+</div>
+<div class="flex-1 w-full max-w-[500px]">
+<div class="relative">
+<div class="absolute -inset-4 bg-primary/20 rounded-3xl blur-2xl"></div>
+<div class="relative glass-card aspect-square rounded-3xl overflow-hidden border-4 border-white dark:border-primary/30 shadow-2xl">
+<img alt="Rishabh Yadav" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-700" data-alt="Professional headshot of Rishabh Yadav" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBc3xcNkkTZauLZ2ixJk-zsTLvFqK33WcJLjRW7Ur-zAjctuCcPA6OG0hYj4z9iXe6A2BK4cQedWMAIM_kj4ghxsKaetD7YxK1Fh6h9jdTtPgtX45pHXNY21XBKM0DNL68Wmr21nXxpxZ2emjj_TGh-ymW67oLE5S6LzTmu5W-QXh8A83LYfEfc3mp1qAF5pCOBdeZ0WN2HMvGGh6_EHsegVogI5qXyqNh3yglyDtRFDlAQ6yGfEnKp7kuKoJAh09mlHR23rN53itcA"/>
+</div>
+</div>
+</div>
+</section>
+<!-- About Section -->
+<section class="py-12 border-t border-slate-200 dark:border-primary/10" id="about">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+<div class="md:col-span-1">
+<h2 class="text-3xl font-bold text-slate-900 dark:text-white">About Me</h2>
+<div class="w-16 h-1 bg-primary mt-2 rounded-full"></div>
+</div>
+<div class="md:col-span-2 space-y-6">
+<p class="text-lg leading-relaxed text-slate-600 dark:text-slate-300">
+                            Electronics student at <span class="text-primary font-semibold">GGSIPU</span> with a passion for building intelligent systems and user-centric designs. Bridging the gap between data insights and beautiful interfaces. 
+                        </p>
+<div class="grid grid-cols-2 gap-6">
+<div class="glass-card p-6 rounded-2xl">
+<span class="text-3xl font-black text-primary">200+</span>
+<p class="text-sm text-slate-500 dark:text-slate-400 font-medium">DSA Problems Solved</p>
+</div>
+<div class="glass-card p-6 rounded-2xl">
+<span class="text-3xl font-black text-primary">5+</span>
+<p class="text-sm text-slate-500 dark:text-slate-400 font-medium">ML Models Deployed</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Skills Section -->
+<section class="py-20" id="skills">
+<h2 class="text-3xl font-bold text-center mb-16 text-slate-900 dark:text-white">Skills &amp; Expertise</h2>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+<!-- UX/UI -->
+<div class="glass-card p-8 rounded-3xl group hover:border-primary/50 transition-all">
+<div class="w-12 h-12 rounded-2xl bg-primary/10 flex items-center justify-center text-primary mb-6 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined">design_services</span>
+</div>
+<h3 class="text-xl font-bold mb-4">Product &amp; UX</h3>
+<ul class="space-y-2 text-slate-500 dark:text-slate-400">
+<li>User Research</li>
+<li>Wireframing</li>
+<li>Prototyping</li>
+<li>Visual Design</li>
+</ul>
+</div>
+<!-- AI/ML -->
+<div class="glass-card p-8 rounded-3xl group hover:border-primary/50 transition-all">
+<div class="w-12 h-12 rounded-2xl bg-blue-500/10 flex items-center justify-center text-blue-500 mb-6 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined">psychology</span>
+</div>
+<h3 class="text-xl font-bold mb-4 text-blue-500">AI/ML</h3>
+<ul class="space-y-2 text-slate-500 dark:text-slate-400">
+<li>Neural Networks</li>
+<li>NLP</li>
+<li>Computer Vision</li>
+<li>Model Training</li>
+</ul>
+</div>
+<!-- Data & Analytics -->
+<div class="glass-card p-8 rounded-3xl group hover:border-primary/50 transition-all">
+<div class="w-12 h-12 rounded-2xl bg-green-500/10 flex items-center justify-center text-green-500 mb-6 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined">query_stats</span>
+</div>
+<h3 class="text-xl font-bold mb-4 text-green-500">Data Analytics</h3>
+<ul class="space-y-2 text-slate-500 dark:text-slate-400">
+<li>Python (Pandas/NumPy)</li>
+<li>Tableau / PowerBI</li>
+<li>Statistical Modeling</li>
+<li>SQL / NoSQL</li>
+</ul>
+</div>
+<!-- Tools -->
+<div class="glass-card p-8 rounded-3xl group hover:border-primary/50 transition-all">
+<div class="w-12 h-12 rounded-2xl bg-purple-500/10 flex items-center justify-center text-purple-500 mb-6 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined">terminal</span>
+</div>
+<h3 class="text-xl font-bold mb-4 text-purple-500">Tools</h3>
+<ul class="space-y-2 text-slate-500 dark:text-slate-400">
+<li>Git / GitHub</li>
+<li>Docker / AWS</li>
+<li>Figma</li>
+<li>VS Code</li>
+</ul>
+</div>
+</div>
+</section>
+<!-- Experience Section -->
+<section class="py-20 bg-primary/5 rounded-[3rem] px-8 md:px-16" id="experience">
+<div class="flex flex-col md:flex-row gap-12">
+<div class="md:w-1/3">
+<h2 class="text-3xl font-bold text-slate-900 dark:text-white">Experience</h2>
+<p class="mt-4 text-slate-500 dark:text-slate-400">My journey through internships and leadership roles.</p>
+</div>
+<div class="md:w-2/3 space-y-12">
+<!-- IBM -->
+<div class="relative pl-8 border-l-2 border-primary/20">
+<div class="absolute w-4 h-4 bg-primary rounded-full -left-[9px] top-1"></div>
+<div class="flex justify-between items-start mb-2">
+<h3 class="text-xl font-bold">IBM Data Analyst Intern</h3>
+<span class="text-sm font-bold text-primary">Remote</span>
+</div>
+<p class="text-slate-600 dark:text-slate-400 leading-relaxed">
+                                Worked on processing large datasets and generating actionable insights using advanced visualization techniques. Focused on optimizing data pipelines.
+                            </p>
+</div>
+<!-- Aeonian Devs -->
+<div class="relative pl-8 border-l-2 border-primary/20">
+<div class="absolute w-4 h-4 bg-primary rounded-full -left-[9px] top-1"></div>
+<div class="flex justify-between items-start mb-2">
+<h3 class="text-xl font-bold">Aeonian Devs UI/UX Intern</h3>
+<span class="text-sm font-bold text-primary">New Delhi</span>
+</div>
+<p class="text-slate-600 dark:text-slate-400 leading-relaxed">
+                                Designed user-centric interfaces for diverse web platforms. Collaborated with developers to ensure pixel-perfect implementation of designs.
+                            </p>
+</div>
+<!-- Leadership -->
+<div class="relative pl-8 border-l-2 border-primary/20">
+<div class="absolute w-4 h-4 bg-primary rounded-full -left-[9px] top-1"></div>
+<div class="flex justify-between items-start mb-2">
+<h3 class="text-xl font-bold">Placement &amp; Program Coordinator</h3>
+<span class="text-sm font-bold text-primary">GGSIPU</span>
+</div>
+<p class="text-slate-600 dark:text-slate-400 leading-relaxed">
+                                Spearheaded department placement activities and organized technical seminars for 200+ students.
+                            </p>
+</div>
+</div>
+</div>
+</section>
+<!-- Projects Section -->
+<section class="py-20" id="work">
+<div class="flex justify-between items-end mb-16">
+<div>
+<h2 class="text-3xl font-bold text-slate-900 dark:text-white">Featured Projects</h2>
+<p class="text-slate-500 mt-2">Selected works in Dev and Data Science.</p>
+</div>
+<button class="text-primary font-bold flex items-center gap-1 hover:gap-2 transition-all">
+                        All Projects <span class="material-symbols-outlined">arrow_right_alt</span>
+</button>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+<!-- Project 1 -->
+<div class="group glass-card rounded-[2rem] overflow-hidden hover:translate-y-[-10px] transition-all duration-500">
+<div class="aspect-video relative overflow-hidden">
+<img alt="Project 1" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="Coaching Academy Platform Landing Page UI" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDqZ70QqioQKicgo5MVVrEPhbRPWOlGQSYky07jWv56SN3U1I7JVRHfBD53OwJvB-qroeghPzlPTf5pwBwSSJzXnnP2Azb43TAk9nsp7okl_HwzIC0k-spWIEtVX4D4x0t790rrA9KwAw4Myj6KSAg3Bk-m2WgKNgrOrlJ4KzQpKIEz3I6RkcO9F9OvbydxO8W1HkQp5nPYEoWUE0xJbX_cVX6S8FDlS_xuT3iq6bAObUmfuu6eSTXe4ItpEA1XxwsFgxCcgE2z3nhq"/>
+<div class="absolute inset-0 bg-primary/20 opacity-0 group-hover:opacity-100 transition-opacity"></div>
+</div>
+<div class="p-8">
+<div class="flex gap-2 mb-4">
+<span class="px-3 py-1 bg-primary/10 text-primary text-[10px] font-bold rounded-full">UI/UX</span>
+<span class="px-3 py-1 bg-slate-100 dark:bg-primary/20 text-slate-500 dark:text-primary text-[10px] font-bold rounded-full">React</span>
+</div>
+<h3 class="text-xl font-bold mb-2 group-hover:text-primary transition-colors">Coaching Academy Portal</h3>
+<p class="text-sm text-slate-500 dark:text-slate-400 mb-6">A complete educational management system for coaching institutes.</p>
+<div class="flex gap-4">
+<button class="p-2 rounded-full border border-slate-200 dark:border-primary/20 text-slate-500 hover:bg-primary hover:text-white transition-all">
+<span class="material-symbols-outlined text-sm">link</span>
+</button>
+<button class="p-2 rounded-full border border-slate-200 dark:border-primary/20 text-slate-500 hover:bg-primary hover:text-white transition-all">
+<span class="material-symbols-outlined text-sm">code</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Project 2 -->
+<div class="group glass-card rounded-[2rem] overflow-hidden hover:translate-y-[-10px] transition-all duration-500">
+<div class="aspect-video relative overflow-hidden">
+<img alt="Project 2" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="Zomato Data Analysis Dashboard with charts and maps" src="https://lh3.googleusercontent.com/aida-public/AB6AXuArYDLrk5CdtIZmfQAxICSliCANfbp0dSUlpVbNuxGENVzs8D4mApu9k5ZTS78WoAOOLOxs_LlGISvQ4WZG13BtlfAYyEbGegBPmmaRnmvXRZ8r3IKDwSilXciP6IYV6uoDRz0hP-MoURQhZCibIgce8-E2BZAYi3yQ0K9jKuIUnSafZDzbY1QV-DrgzJO0RZY-jq0Dtdg5vneIHYME75p8y1fS_-rDTh_eCyIKHMfDbVQ7Kzt4_LOpZ6oTqaSLiyQU6pe-ZrzSQuSR"/>
+<div class="absolute inset-0 bg-green-500/20 opacity-0 group-hover:opacity-100 transition-opacity"></div>
+</div>
+<div class="p-8">
+<div class="flex gap-2 mb-4">
+<span class="px-3 py-1 bg-green-500/10 text-green-600 text-[10px] font-bold rounded-full">DATA SCIENCE</span>
+<span class="px-3 py-1 bg-slate-100 dark:bg-primary/20 text-slate-500 dark:text-primary text-[10px] font-bold rounded-full">Python</span>
+</div>
+<h3 class="text-xl font-bold mb-2 group-hover:text-green-600 transition-colors">Zomato Data Analysis</h3>
+<p class="text-sm text-slate-500 dark:text-slate-400 mb-6">Comprehensive spatial analysis of restaurant trends using Python &amp; Tableau.</p>
+<div class="flex gap-4">
+<button class="p-2 rounded-full border border-slate-200 dark:border-primary/20 text-slate-500 hover:bg-green-600 hover:text-white transition-all">
+<span class="material-symbols-outlined text-sm">bar_chart</span>
+</button>
+<button class="p-2 rounded-full border border-slate-200 dark:border-primary/20 text-slate-500 hover:bg-green-600 hover:text-white transition-all">
+<span class="material-symbols-outlined text-sm">code</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Project 3 -->
+<div class="group glass-card rounded-[2rem] overflow-hidden hover:translate-y-[-10px] transition-all duration-500">
+<div class="aspect-video relative overflow-hidden">
+<img alt="Project 3" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="House price prediction app UI with input fields" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBur1E5074soCJr2gq3Sppjd9lJyFsNd8lwnNMOKUnYOxjRM8PBOaldZdSJJF7vy-9TfW6Uzwvqa74NNRZiIxeM-z2us5qrAmMA7cH3WzcC1JG5axBP-YoD8NeMr4Duh_wDD0rWfpj_8n42Q6m3Omsu9YUz4koa-aI3XM84IqSPnoOoQ-Bwp0xn22oBzIYah3RZZ7V4bSVfaxMLarRaC8tR6e3Vkfwr6HdPvv0nohxG8kmx0FgyxQwGrLXv2O9R62xxI5y_VjLZ0IXg"/>
+<div class="absolute inset-0 bg-blue-500/20 opacity-0 group-hover:opacity-100 transition-opacity"></div>
+</div>
+<div class="p-8">
+<div class="flex gap-2 mb-4">
+<span class="px-3 py-1 bg-blue-500/10 text-blue-600 text-[10px] font-bold rounded-full">ML MODEL</span>
+<span class="px-3 py-1 bg-slate-100 dark:bg-primary/20 text-slate-500 dark:text-primary text-[10px] font-bold rounded-full">Regression</span>
+</div>
+<h3 class="text-xl font-bold mb-2 group-hover:text-blue-600 transition-colors">House Price Predictor</h3>
+<p class="text-sm text-slate-500 dark:text-slate-400 mb-6">Advanced regression model deployed to predict real estate prices with high accuracy.</p>
+<div class="flex gap-4">
+<button class="p-2 rounded-full border border-slate-200 dark:border-primary/20 text-slate-500 hover:bg-blue-600 hover:text-white transition-all">
+<span class="material-symbols-outlined text-sm">visibility</span>
+</button>
+<button class="p-2 rounded-full border border-slate-200 dark:border-primary/20 text-slate-500 hover:bg-blue-600 hover:text-white transition-all">
+<span class="material-symbols-outlined text-sm">code</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Footer Section -->
+<footer class="mt-20 glass-card p-12 rounded-[3rem] text-center">
+<h2 class="text-4xl font-black mb-6">Ready to create something amazing?</h2>
+<p class="text-slate-500 dark:text-slate-400 mb-10 max-w-xl mx-auto">
+                    I'm currently looking for new opportunities in Software Dev and AI/ML roles. Let's build something that matters.
+                </p>
+<div class="flex flex-col md:flex-row justify-center items-center gap-8 mb-12">
+<a class="flex items-center gap-3 text-lg font-bold text-primary group" href="mailto:contact@rishabh.com">
+<span class="material-symbols-outlined bg-primary/10 p-3 rounded-full group-hover:bg-primary group-hover:text-white transition-all">mail</span>
+                        contact@rishabh.com
+                    </a>
+<div class="w-px h-8 bg-slate-200 dark:bg-primary/20 hidden md:block"></div>
+<div class="flex gap-6">
+<a class="w-12 h-12 glass-card rounded-full flex items-center justify-center text-slate-500 hover:text-primary transition-all" href="#">
+<svg class="w-5 h-5 fill-current" viewbox="0 0 24 24"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"></path></svg>
+</a>
+<a class="w-12 h-12 glass-card rounded-full flex items-center justify-center text-slate-500 hover:text-primary transition-all" href="#">
+<svg class="w-5 h-5 fill-current" viewbox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"></path></svg>
+</a>
+</div>
+</div>
+<p class="text-xs text-slate-400 uppercase tracking-widest font-bold">© 2024 Rishabh Yadav. Built with passion &amp; precision.</p>
+</footer>
+</main>
+</div>
+</body></html>
